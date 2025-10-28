@@ -15,7 +15,7 @@
     "web-vitals": "^1.1.2"
   },
   "engines": {
-    "node": "14.x"
+    "node": "22.x"
   },
   "scripts": {
     "start": "NODE_OPTIONS=--openssl-legacy-provider SKIP_PREFLIGHT_CHECK=true react-scripts start",
